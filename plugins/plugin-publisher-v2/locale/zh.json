@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "发布插件到 GitHub（v2）",
+    "description": "把一个或多个本地插件文件夹发布到单个 GitHub 仓库，仓库采用官方 pnpm workspace 结构（每个 bundle 位于 plugins/<name>/），可用仓库 URL 加子目录规格安装。"
+  }
+}
