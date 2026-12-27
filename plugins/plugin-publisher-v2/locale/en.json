@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Publish plugins to GitHub (v2)",
+    "description": "Publishes one or more local plugin folders to a single GitHub repository laid out as an official pnpm workspace (plugins/<name>/ per bundle), installable with the repository URL plus a subdirectory spec."
+  }
+}
