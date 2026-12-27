@@ -1,0 +1,43 @@
+{
+  "name": "@local/plugin-publisher-v2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Publishes one or more local DeepSeek Harness plugin folders to a single GitHub repository laid out as an official pnpm workspace (plugins/<name>/ per bundle), which anyone can install with the repository URL plus a subdirectory spec.",
+  "keywords": [
+    "dsh",
+    "plugin",
+    "github",
+    "publish",
+    "pnpm-workspace",
+    "monorepo"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
