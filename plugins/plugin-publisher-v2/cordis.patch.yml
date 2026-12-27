@@ -1,0 +1,6 @@
+- insert:
+    - id: plugin-publisher-v2
+      name: '@local/plugin-publisher-v2'
+      config:
+        sourceRoots:
+          - '/home/dshuser/data/plugins'
